@@ -160,6 +160,9 @@ The library now includes a universal pattern catalogue, conversation-derived dom
 
 User-supplied Bootstrap, React, Tailwind, shadcn/ui, Material UI, Ant Design and custom design systems can be inventoried and mapped through the documented ingestion workflow. Their runtimes and licenses remain external and must be validated independently.
 
+##INSTALL:
+https://chatgpt.com/plugins/plugins_6b15da34c67c8191826157666879a51d?utm_source=chatgpt.com
+
 ## Version and licence
 
 See `VERSION`, `CHANGELOG.md` and `LICENSE.md`. The licence is retained as supplied; consult its terms before redistribution or commercial use.
